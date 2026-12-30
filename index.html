@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Benakashetti Pooja — Computer Science Engineering Resume</title>
+  <meta
+    name="description"
+    content="ATS-friendly resume and portfolio of Benakashetti Pooja, a Computer Science Engineering student."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Skip to content link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <nav class="navbar no-print" aria-label="Primary Navigation">
+    <div class="container nav-container">
+      <a href="#top" class="nav-brand">
+        <span class="brand-monogram" aria-hidden="true">BP</span>
+        <span class="brand-text">Benakashetti Pooja</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#objective" class="nav-link">Objective</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#performance" class="nav-link">SGPA</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Professional Header -->
+  <header id="top" class="hero-header">
+    <div class="container header-card">
+      <div class="header-main">
+        <div class="header-profile">
+          <div class="profile-photo-wrap">
+            <img
+              src="assets/images/profile-photo.jpg"
+              alt="Profile photo of Benakashetti Pooja"
+              class="profile-photo"
+            />
+          </div>
+          <div class="header-identity">
+            <span class="role-badge">Computer Science Engineering Student</span>
+            <h1 class="candidate-name">Benakashetti Pooja</h1>
+            <p class="candidate-tagline">
+              Undergraduate CSE Student &bull; Fresher Seeking Internship &amp; Entry-Level Opportunities
+            </p>
+          </div>
+        </div>
+
+        <div class="header-actions no-print">
+          <button type="button" id="downloadPdfBtn" class="btn btn-primary">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Download Resume as PDF
+          </button>
+          <button type="button" id="printResumeBtn" class="btn btn-secondary">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9" />
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+              <rect x="6" y="14" width="12" height="8" />
+            </svg>
+            Print Resume
+          </button>
+        </div>
+      </div>
+
+      <div class="header-contact-bar">
+        <a href="tel:+919008018472" class="contact-pill">
+          <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span>+91 9008018472</span>
+        </a>
+
+        <a href="mailto:pb3328625@gmail.com" class="contact-pill">
+          <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+          <span>pb3328625@gmail.com</span>
+        </a>
+
+        <span class="contact-pill contact-pill-muted">
+          <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          <span>[Editable: City, State, India]</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <!-- Career Objective -->
+    <section id="objective" class="resume-section reveal">
+      <div class="section-header">
+        <h2 class="section-title">Career Objective</h2>
+        <div class="section-accent" aria-hidden="true"></div>
+      </div>
+      <div class="card objective-card">
+        <p class="objective-text">
+          Motivated Computer Science Engineering student with a strong academic foundation and a commitment to
+          continuous learning. Seeking an entry-level software engineering or internship opportunity where I can
+          apply my problem-solving abilities, collaborate with experienced teams, and contribute to impactful
+          technology solutions.
+        </p>
+        <p class="editable-note no-print">
+          <strong>Editable Placeholder Note:</strong> Tailor this objective to highlight your target role or
+          domain interest (e.g., Full-Stack Development, AI/ML, Data Analytics).
+        </p>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="resume-section reveal">
+      <div class="section-header">
+        <h2 class="section-title">Education</h2>
+        <div class="section-accent" aria-hidden="true"></div>
+      </div>
+
+      <div class="cards-grid education-grid">
+        <!-- Engineering -->
+        <article class="card edu-card edu-card-featured">
+          <div class="edu-top">
+            <span class="edu-badge">Undergraduate</span>
+            <span class="edu-year">[Editable: 2023 – 2027]</span>
+          </div>
+          <h3 class="edu-degree">B.E. / B.Tech in Computer Science &amp; Engineering</h3>
+          <p class="edu-institution">[Editable: Engineering College / University Name]</p>
+          <div class="edu-meta">
+            <span class="meta-chip">4-Sem Avg SGPA: <strong>8.51</strong></span>
+            <span class="meta-chip">Semesters Completed: <strong>4</strong></span>
+          </div>
+        </article>
+
+        <!-- 12th Standard (PUC) -->
+        <article class="card edu-card">
+          <div class="edu-top">
+            <span class="edu-badge">12th Standard (PUC)</span>
+            <span class="edu-year">2023</span>
+          </div>
+          <h3 class="edu-degree">Pre-University Course (PUC)</h3>
+          <p class="edu-institution">Manthaya Girls PU College</p>
+          <p class="edu-board">Board: Karnataka School Examination and Assessment Board</p>
+          <div class="edu-meta">
+            <span class="meta-chip">Total Marks: <strong>561 / 600</strong></span>
+            <span class="meta-chip meta-chip-accent">Result: <strong>Distinction</strong></span>
+          </div>
+        </article>
+
+        <!-- 10th Standard (SSLC) -->
+        <article class="card edu-card">
+          <div class="edu-top">
+            <span class="edu-badge">10th Standard (SSLC)</span>
+            <span class="edu-year">2021</span>
+          </div>
+          <h3 class="edu-degree">Secondary School Leaving Certificate (SSLC)</h3>
+          <p class="edu-institution">[Editable: High School Name]</p>
+          <p class="edu-board">Board: Karnataka Secondary Education Examination Board</p>
+          <div class="edu-meta">
+            <span class="meta-chip">Total Marks: <strong>593 / 625</strong></span>
+            <span class="meta-chip meta-chip-accent">Percentage: <strong>94.88%</strong></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Academic Performance -->
+    <section id="performance" class="resume-section reveal">
+      <div class="section-header">
+        <h2 class="section-title">Academic Performance</h2>
+        <div class="section-accent" aria-hidden="true"></div>
+      </div>
+
+      <div class="card performance-card">
+        <div class="performance-summary">
+          <div class="summary-stat">
+            <span class="stat-label">Engineering Average (4 Sems)</span>
+            <span class="stat-value">8.51 <small>/ 10</small></span>
+          </div>
+          <div class="summary-stat">
+            <span class="stat-label">Highest Semester SGPA</span>
+            <span class="stat-value">9.05 <small>(Sem 2)</small></span>
+          </div>
+          <div class="summary-stat">
+            <span class="stat-label">PUC Result (2023)</span>
+            <span class="stat-value">561 / 600 <small>(Distinction)</small></span>
+          </div>
+          <div class="summary-stat">
+            <span class="stat-label">SSLC Percentage (2021)</span>
+            <span class="stat-value">94.88% <small>(593/625)</small></span>
+          </div>
+        </div>
+
+        <h3 class="subsection-title">Engineering Semester-wise SGPA</h3>
+
+        <div class="sgpa-grid">
+          <div class="sgpa-item">
+            <div class="sgpa-header">
+              <span class="sgpa-sem">Semester 1</span>
+              <span class="sgpa-score">8.75</span>
+            </div>
+            <div class="sgpa-bar-track" role="progressbar" aria-valuenow="8.75" aria-valuemin="0" aria-valuemax="10" aria-label="Semester 1 SGPA 8.75 out of 10">
+              <div class="sgpa-bar-fill" data-width="87.5"></div>
+            </div>
+          </div>
+
+          <div class="sgpa-item">
+            <div class="sgpa-header">
+              <span class="sgpa-sem">Semester 2</span>
+              <span class="sgpa-score">9.05</span>
+            </div>
+            <div class="sgpa-bar-track" role="progressbar" aria-valuenow="9.05" aria-valuemin="0" aria-valuemax="10" aria-label="Semester 2 SGPA 9.05 out of 10">
+              <div class="sgpa-bar-fill sgpa-bar-peak" data-width="90.5"></div>
+            </div>
+          </div>
+
+          <div class="sgpa-item">
+            <div class="sgpa-header">
+              <span class="sgpa-sem">Semester 3</span>
+              <span class="sgpa-score">8.20</span>
+            </div>
+            <div class="sgpa-bar-track" role="progressbar" aria-valuenow="8.20" aria-valuemin="0" aria-valuemax="10" aria-label="Semester 3 SGPA 8.20 out of 10">
+              <div class="sgpa-bar-fill" data-width="82"></div>
+            </div>
+          </div>
+
+          <div class="sgpa-item">
+            <div class="sgpa-header">
+              <span class="sgpa-sem">Semester 4</span>
+              <span class="sgpa-score">8.05</span>
+            </div>
+            <div class="sgpa-bar-track" role="progressbar" aria-valuenow="8.05" aria-valuemin="0" aria-valuemax="10" aria-label="Semester 4 SGPA 8.05 out of 10">
+              <div class="sgpa-bar-fill" data-width="80.5"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills & Soft Skills -->
+    <section id="skills" class="resume-section reveal">
+      <div class="skills-two-col">
+        <!-- Technical Skills -->
+        <div class="skills-block">
+          <div class="section-header">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="section-accent" aria-hidden="true"></div>
+          </div>
+          <div class="card placeholder-card">
+            <div class="placeholder-banner">
+              <span class="placeholder-tag">Editable Placeholder</span>
+              <span>Replace with your verified technical skills</span>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-group-title">Programming Languages</h3>
+              <ul class="tag-list">
+                <li class="tag-placeholder">[e.g., C, Python, Java]</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-group-title">Web &amp; Databases</h3>
+              <ul class="tag-list">
+                <li class="tag-placeholder">[e.g., HTML, CSS, JavaScript, SQL]</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-group-title">Tools &amp; Core Subjects</h3>
+              <ul class="tag-list">
+                <li class="tag-placeholder">[e.g., Git, VS Code, DSA, DBMS, OS]</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="skills-block">
+          <div class="section-header">
+            <h2 class="section-title">Soft Skills</h2>
+            <div class="section-accent" aria-hidden="true"></div>
+          </div>
+          <div class="card placeholder-card">
+            <div class="placeholder-banner">
+              <span class="placeholder-tag">Editable Placeholder</span>
+              <span>Replace with your personal strengths</span>
+            </div>
+            <ul class="soft-skills-list">
+              <li class="tag-placeholder">[Editable: Communication &amp; Presentation]</li>
+              <li class="tag-placeholder">[Editable: Team Collaboration]</li>
+              <li class="tag-placeholder">[Editable: Analytical &amp; Problem Solving]</li>
+              <li class="tag-placeholder">[Editable: Time Management &amp; Adaptability]</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="resume-section reveal">
+      <div class="section-header">
+        <h2 class="section-title">Certifications</h2>
+        <div class="section-accent" aria-hidden="true"></div>
+      </div>
+
+      <div class="cards-grid certs-grid">
+        <!-- Adobe Document Design -->
+        <article class="card cert-card">
+          <button
+            type="button"
+            class="cert-visual-btn"
+            data-cert-title="Document Design"
+            data-cert-issuer="Adobe (via Coursera) • Dec 20, 2026"
+            aria-label="Preview Adobe Document Design certificate"
+          >
+            <img
+              src="assets/certificates/adobe-document-design.jpg"
+              alt="Adobe Document Design Certificate awarded to Benakashetti Pooja via Coursera"
+              class="cert-img"
+              loading="lazy"
+            />
+          </button>
+          <div class="cert-body">
+            <span class="cert-issuer">Adobe &bull; Coursera &bull; Dec 20, 2026</span>
+            <h3 class="cert-title">Document Design</h3>
+            <p class="cert-desc">
+              Course certificate authorized by Adobe and offered through Coursera.
+            </p>
+          </div>
+        </article>
+
+        <!-- IBM Getting Started with Artificial Intelligence -->
+        <article class="card cert-card">
+          <button
+            type="button"
+            class="cert-visual-btn"
+            data-cert-title="Getting Started with Artificial Intelligence"
+            data-cert-issuer="IBM SkillsBuild • Jun 10, 2026"
+            aria-label="Preview IBM Getting Started with Artificial Intelligence certificate"
+          >
+            <img
+              src="assets/certificates/ibm-getting-started-ai.jpg"
+              alt="IBM SkillsBuild Getting Started with Artificial Intelligence Certificate awarded to B Pooja"
+              class="cert-img"
+              loading="lazy"
+            />
+          </button>
+          <div class="cert-body">
+            <span class="cert-issuer">IBM SkillsBuild &bull; Jun 10, 2026</span>
+            <h3 class="cert-title">Getting Started with Artificial Intelligence</h3>
+            <p class="cert-desc">
+              Credential issued by IBM SkillsBuild recognizing foundational AI knowledge.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="resume-section reveal">
+      <div class="section-header">
+        <h2 class="section-title">Projects</h2>
+        <div class="section-accent" aria-hidden="true"></div>
+        <a href="projects.html" class="section-link no-print">Projects Page &rarr;</a>
+      </div>
+
+      <div class="cards-grid projects-grid">
+        <!-- Project 1: Sakhi -->
+        <article class="card project-card">
+          <div class="project-card-top">
+            <span class="project-icon-wrap" aria-hidden="true">
+              <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </span>
+            <span class="project-badge">Mini Project</span>
+          </div>
+          <h3 class="project-title">Sakhi – A Multilingual Menstrual Cycle Tracker and PCOS Awareness Screening Web Application</h3>
+          <p class="project-desc">
+            A web application designed to help users track their menstrual cycles, access menstrual health information in multiple languages, and learn about PCOS through an awareness and screening feature.
+          </p>
+        </article>
+
+        <!-- Project 2: Rocket Launch Animation -->
+        <article class="card project-card">
+          <div class="project-card-top">
+            <span class="project-icon-wrap" aria-hidden="true">
+              <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+              </svg>
+            </span>
+            <span class="project-badge">Subject: Computer Graphics</span>
+          </div>
+          <h3 class="project-title">Rocket Launch Animation</h3>
+          <p class="project-desc">
+            A Computer Graphics project that demonstrates a rocket launch through computer-generated animation.
+          </p>
+        </article>
+
+        <!-- Project 3: Go-Back-N Protocol Simulation -->
+        <article class="card project-card">
+          <div class="project-card-top">
+            <span class="project-icon-wrap" aria-hidden="true">
+              <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="6" height="6" rx="1" />
+                <rect x="16" y="3" width="6" height="6" rx="1" />
+                <rect x="9" y="15" width="6" height="6" rx="1" />
+                <path d="M5 9v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9" />
+                <line x1="12" y1="14" x2="12" y2="15" />
+              </svg>
+            </span>
+            <span class="project-badge">Subject: Computer Networks</span>
+          </div>
+          <h3 class="project-title">Go-Back-N Protocol Simulation</h3>
+          <p class="project-desc">
+            A Computer Networks project demonstrating the Go-Back-N Automatic Repeat reQuest (ARQ) protocol and its working through simulation.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section id="contact" class="resume-section reveal">
+      <div class="section-header">
+        <h2 class="section-title">Contact Information</h2>
+        <div class="section-accent" aria-hidden="true"></div>
+      </div>
+
+      <div class="card contact-card">
+        <div class="contact-grid">
+          <div class="contact-item">
+            <span class="contact-label">Phone</span>
+            <div class="contact-value-row">
+              <a href="tel:+919008018472" class="contact-link">+91 9008018472</a>
+              <button type="button" class="copy-btn no-print" data-copy="9008018472" aria-label="Copy phone number">
+                Copy
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <div class="contact-value-row">
+              <a href="mailto:pb3328625@gmail.com" class="contact-link">pb3328625@gmail.com</a>
+              <button type="button" class="copy-btn no-print" data-copy="pb3328625@gmail.com" aria-label="Copy email address">
+                Copy
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">LinkedIn / GitHub</span>
+            <div class="contact-value-row">
+              <span class="contact-placeholder">[Editable: Add your LinkedIn &amp; GitHub profile URLs]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Benakashetti Pooja &bull; Computer Science Engineering Resume</p>
+    </div>
+  </footer>
+
+  <!-- Certificate Preview Modal -->
+  <div id="certModal" class="modal no-print" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <span id="modalIssuer" class="cert-issuer"></span>
+          <h3 id="modalTitle" class="modal-title"></h3>
+        </div>
+        <button type="button" id="closeModalBtn" class="modal-close" aria-label="Close certificate preview">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast no-print" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
